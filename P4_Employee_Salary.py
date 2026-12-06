@@ -1,3 +1,4 @@
+# class variables vs instance variables
 class Employee:
   company = "UBS"
   def __init__(self,name,employee_id,basic_salary):
