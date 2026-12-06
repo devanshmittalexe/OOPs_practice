@@ -1,0 +1,67 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment Variables / Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build & Distribution
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Database files
+*.sqlite3
+*.db
+
+# Temporary files
+tmp/
+temp/
+
+# Model artifacts
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pth
+*.pt
+*.onnx
+
+# Data files (avoid uploading large datasets)
+data/raw/
+data/processed/
+
+# QuantCore specific
+outputs/
+reports/generated/
