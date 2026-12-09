@@ -65,3 +65,5 @@ data/processed/
 # QuantCore specific
 outputs/
 reports/generated/
+
+tempCodeRunnerFile.py
